@@ -1,0 +1,29 @@
+# Web 框架与服务器
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# 数据层
+# 注意：asyncmy 无 cp313 wheel，Python 3.13 下使用纯 Python 异步驱动 aiomysql
+sqlalchemy[asyncio]==2.0.36
+aiomysql==0.2.0
+alembic==1.14.0
+
+# 配置
+pydantic==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+
+# HTTP 客户端（调用 DeepSeek）
+httpx==0.28.1
+
+# 认证与安全
+pyjwt==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# 限流
+slowapi==0.1.9
+
+# 测试
+pytest==8.3.4
+pytest-asyncio==0.25.0

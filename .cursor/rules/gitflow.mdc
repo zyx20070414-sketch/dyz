@@ -1,0 +1,35 @@
+---
+description: 强制遵守 GitFlow：main/dev/feature，禁止直接改 main
+alwaysApply: true
+---
+
+# GitFlow（必须严格遵守）
+
+## 分支模型
+
+| 分支 | 用途 | 规则 |
+|---|---|---|
+| `main` | 生产稳定代码 | **禁止**在此分支直接修改、commit、push |
+| `dev` | 集成开发 | 所有 feature 合并到此；可 push 到远程 |
+| `feature/<task-name>` | 单任务开发 | **必须**从 `dev` 检出；开发完成后合并回 `dev` |
+
+## Agent 工作流（每次任务）
+
+1. `git checkout dev && git pull`（有远程时）
+2. `git checkout -b feature/<简短任务名>`（例如 `feature/docker-compose`）
+3. 仅在该 feature 分支上改代码并 commit
+4. 合并回 `dev`：`git checkout dev && git merge --no-ff feature/<name>`
+5. **不要**把 feature 直接合并进 `main`
+6. 功能就绪后：`git push -u origin dev`，再开 **PR：`dev` → `main`**
+7. 等待 PR 审查/合并；**禁止** `git push origin main`
+
+## 硬性禁令
+
+- 禁止在 `main` 上 `commit` / `push` / `rebase` / 直接改文件后提交
+- 禁止 `git push --force` 到 `main` 或 `dev`
+- 禁止删除远程 `main`
+- 合并进 `main` **只能通过 Pull Request**，不得本地直推
+
+## 提交信息
+
+使用简洁英文或中文说明「为什么」，例如：`feat: add docker compose for full stack`

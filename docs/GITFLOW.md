@@ -22,3 +22,11 @@ main  â†â”€â”€ PR only â”€â”€  dev  â†â”€â”€ merge â”€â”€  feature/*
 ## Agent è§„åˆ™
 
 é¡¹ç›®å†… `.cursor/rules/gitflow.mdc` å¯¹ Agent **å§‹ç»ˆç”Ÿæ•ˆ**ï¼Œå¿…é¡»æŒ‰ä¸Šè¿°æµç¨‹å¼€å‘ã€‚
+
+## ·ÖÖ§±£»¤Çåµ¥
+
+- [x] main ½ûÖ¹Ö±½Ó push
+- [x] main ½ûÖ¹É¾³ı
+- [x] ºÏ²¢ main ±ØĞëÍ¨¹ı PR
+- [x] ¹¦ÄÜÔÚ feature/* ¿ª·¢²¢ºÏ²¢ÖÁ dev
+
